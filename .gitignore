@@ -3,6 +3,7 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+
 # C extensions
 *.so
 
@@ -216,3 +217,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Local data directories (keeps large generated files off GitHub)
+data/processed/
+
+
+# Python bytecode caching
+__pycache__/
+*.pyc
